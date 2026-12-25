@@ -1,4 +1,4 @@
-<h1 align="center">Calendar Timer — WordPress Countdown Plugin</h1>
+<h1 align="center">Calendar Timer - WordPress Countdown Plugin</h1>
 <p align="center">
   <img src="https://img.shields.io/badge/WordPress-5.0+-21759B?logo=wordpress&logoColor=white" alt="WordPress 5.0+">
   <img src="https://img.shields.io/badge/PHP-7.4+-777BB4?logo=php&logoColor=white" alt="PHP 7.4+">
@@ -36,12 +36,12 @@ Calendar Timer adds a custom `Wydarzenia` (Events) post type to WordPress and ex
 
 ## Features
 
-- **Smart countdown** — always targets the next upcoming event and switches automatically when one ends
-- **Multiple shortcodes** — place any number of `[calendar_countdown]` instances on the same page with independent offset support
-- **Automatic year rollover** — past events advance to the same date next year with no manual intervention
-- **AJAX updates** — real-time refresh without full page reloads
-- **Responsive UI** — mobile-friendly layout with smooth CSS animations
-- **Security hardened** — nonce verification, rate limiting, input sanitization, and XSS/SQL injection protection out of the box
+- **Smart countdown**: always targets the next upcoming event and switches automatically when one ends
+- **Multiple shortcodes**: place any number of `[calendar_countdown]` instances on the same page with independent offset support
+- **Automatic year rollover**: past events advance to the same date next year with no manual intervention
+- **AJAX updates**: real-time refresh without full page reloads
+- **Responsive UI**: mobile-friendly layout with smooth CSS animations
+- **Security hardened**: nonce verification, rate limiting, input sanitization, and XSS/SQL injection protection out of the box
 
 ---
 
